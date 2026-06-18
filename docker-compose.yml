@@ -6,7 +6,7 @@ services:
     restart: unless-stopped
     labels:
       - traefik.enable=true
-      - traefik.http.routers.traefik.rule=Host(`traefik.minpeter.tech`) && PathPrefix(`/api`, `/dashboard`)
+      - traefik.http.routers.traefik.rule=Host(`traefik.minpeter.uk`) && PathPrefix(`/api`, `/dashboard`)
       - traefik.http.routers.traefik.service=api@internal
       - traefik.http.routers.traefik.middlewares=traefik-auth
       - traefik.http.middlewares.traefik-auth.basicauth.usersfile=/run/secrets/traefik-usersfile
@@ -38,7 +38,7 @@ services:
       - DOCKGE_STACKS_DIR=/stacks
     labels:
       - traefik.enable=true
-      - traefik.http.routers.dockge.rule=Host(`dockge.minpeter.tech`)
+      - traefik.http.routers.dockge.rule=Host(`dockge.minpeter.uk`)
 
   watchtower:
     image: containrrr/watchtower

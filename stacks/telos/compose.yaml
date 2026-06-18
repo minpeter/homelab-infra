@@ -6,12 +6,12 @@ services:
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
     environment:
-      - OAUTH_REDIRECT_URL=https://telos.minpeter.tech
+      - OAUTH_REDIRECT_URL=https://telos.minpeter.uk
       - GITHUB_CLIENT_ID=2fc583e09eaf299e94d4
       - GITHUB_CLIENT_SECRET=2949296e8af91f14ac19841aad765f4b5b540b9e
     labels:
       - traefik.enable=true
-      - traefik.http.routers.telos-ctf.rule=Host(`telos.minpeter.tech`)
+      - traefik.http.routers.telos-ctf.rule=Host(`telos.minpeter.uk`)
     networks:
       - traefik
 networks:

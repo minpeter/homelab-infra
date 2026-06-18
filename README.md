@@ -67,7 +67,7 @@ https://dockge.domain.com로 접속해서 필요한 서비스를 시작시킨다
 ```toml
 [http.routers]
   [http.routers.[service]]
-    rule = "Host(`[service].minpeter.tech`)"
+    rule = "Host(`[service].minpeter.uk`)"
     service = "[service]-ext-srv"
     [http.routers.[service].tls]
 [[http.services.[service]-ext-srv.loadBalancer.servers]]
@@ -85,7 +85,7 @@ https://dockge.domain.com로 접속해서 필요한 서비스를 시작시킨다
 ```toml
 [tcp.routers]
   [tcp.routers.[service]]
-    rule = "HostSNI(`[service].minpeter.tech`)"
+    rule = "HostSNI(`[service].minpeter.uk`)"
     service = "[service]-ext-srv"
     [tcp.routers.[service].tls]
 [[tcp.services.[service]-ext-srv.loadBalancer.servers]]

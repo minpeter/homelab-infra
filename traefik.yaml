@@ -41,13 +41,13 @@ entryPoints:
       tls:
         certResolver: letsencrypt
         domains:
-          - main: minpeter.tech
+          - main: minpeter.uk
             sans:
               [
-                "*.minpeter.tech",
-                "*.dklodd.minpeter.tech",
-                "*.ctf.minpeter.tech",
-                "*.telos.minpeter.tech",
+                "*.minpeter.uk",
+                "*.dklodd.minpeter.uk",
+                "*.ctf.minpeter.uk",
+                "*.telos.minpeter.uk",
               ]
           - main: tmpf.me
             sans: ["*.tmpf.me"]

@@ -7,7 +7,7 @@ services:
       - ./data.db:/data.db
     labels:
       - traefik.enable=true
-      - traefik.http.routers.lucid.rule=Host(`lucid.minpeter.tech`)
+      - traefik.http.routers.lucid.rule=Host(`lucid.minpeter.uk`)
     networks:
       - traefik
 networks:

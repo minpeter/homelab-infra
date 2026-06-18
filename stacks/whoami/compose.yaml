@@ -6,7 +6,7 @@ services:
     container_name: whoami
     labels:
       - traefik.enable=true
-      - traefik.http.routers.whoami.rule=Host(`whoami.minpeter.tech`)
+      - traefik.http.routers.whoami.rule=Host(`whoami.minpeter.uk`)
       - traefik.http.routers.whoami.middlewares=traefik-auth
     networks:
       - traefik
